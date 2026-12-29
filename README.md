@@ -1,36 +1,41 @@
-# 👋 Hi, I'm Sarju Dharsandiya  
+# Hi, I'm Sarju
 
-🚀 **Web Developer | 2.5+ Years Experience**  
-💻 **React.js | Next.js | TypeScript | JavaScript | Node.js | Express.js**  
+**Senior AI-Powered Software Development Engineer** in Rajkot, India. 4+ years building software.
 
----
+I build AI products people can trust, from the agents and the services behind them to the web and mobile apps people use.
 
-### **🚀 About Me**
-I'm a passionate **Full Stack Web Developer** with **2.5+ years of experience**, specializing in building scalable and high-performance applications. I love crafting beautiful, functional, and optimized web experiences using modern technologies.  
+**[See my portfolio](https://sarju-portfolio.vercel.app)**
 
-- 🔭 Currently working at **Zignuts Technolab, Gandhinagar**  
-- 🌱 Constantly learning and exploring new tech in the **JavaScript ecosystem**  
-- 💡 Love working on **innovative & challenging projects**  
-- ⚡ Open to **collaborations & exciting opportunities**  
+## What I do
 
----
+- Lead a team of 4 to 5 engineers at Zignuts Technolab and work directly with clients
+- Build AI features with access rules, human approval and answers that can be checked
+- Ship web apps with React and Next.js, and iOS and Android apps with React Native
+- Work on the Python services behind AI agents
 
-### **🛠️ Tech Stack**  
+## Skills
 
-💻 **Frontend:** Html, Css, React.js, Next.js, TypeScript, JavaScript, Tailwind CSS  
-🛠️ **Backend:** Node.js, Express.js, Sails.js 
-🛢️ **Databases:** MongoDB, MySQL  
-🔗 **Other Tools:** Git, GitHub, Stripe, REST APIs  
+| Area | Tools and practices |
+|---|---|
+| **AI engineering** | Multi-agent systems, LangGraph, RAG, vector search, tool calling, context engineering, LLM evaluation, guardrails, human-in-the-loop, voice and multimodal AI |
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query |
+| **Mobile** | React Native, iOS, Android |
+| **Backend** | Python, Django, FastAPI, Node.js, Express, WebSockets |
+| **Data** | PostgreSQL, MongoDB, MySQL, Redis |
+| **Quality and delivery** | Cypress, Jest, Docker, CI/CD, AI monitoring |
 
----
+## Selected work
 
-### **📫 Connect with Me**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/sarju-dharsandiya)  
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github)](https://github.com/sarju90)  
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/9016161800)  
+Most of my work is private client work, so it is described here without names.
 
-📧 **Email:** [dharsandiyasarju.it@gmail.com](mailto:dharsandiyasarju.it@gmail.com)  
+- **Multi-agent AI platform for the music industry:** one assistant, nine specialist agents and 2,000+ actions they can take, on web, desktop, iOS and Android
+- **AI farming assistant:** plans a farmer's season and answers by voice in English, Hindi and Gujarati (team hackathon project)
+- **AI resume analyzer and builder:** scores a resume the way hiring software reads it, then explains what to improve
 
----
+[Details and more projects](https://sarju-portfolio.vercel.app/#projects)
 
-🚀 **Let's build something amazing together!**  
+## Work with me
+
+I'm happy to hear from clients with a product to build and from companies hiring a senior engineer.
+
+[Email](mailto:sarju.dharsandiya13@gmail.com) · [LinkedIn](https://linkedin.com/in/sarju-dharsandiya) · [WhatsApp](https://wa.me/919016161800)
