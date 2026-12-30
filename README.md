@@ -23,8 +23,8 @@ I build AI products people can trust, from the agents and the services behind th
 
 **Software Development Engineer**, Zignuts Technolab (July 2024 – June 2025)
 - Worked directly with 2 clients to gather requirements and plan releases
-- Built 70+ reusable components for a work order platform with 15+ modules, and connected 9 API services
-- Made a team operations platform faster with TanStack Query and Redux Toolkit
+- Created 70+ reusable components in Storybook, used across 15+ modules of a work order platform, and connected 9 API services
+- Built role-based dashboards and Cypress end-to-end tests for a resource planning platform
 - Skills: React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Firebase, Storybook, Cypress
 
 **Junior Web Developer**, Zignuts Technolab (July 2023 – June 2024)
