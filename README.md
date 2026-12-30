@@ -1,6 +1,6 @@
 # Hi, I'm Sarju
 
-**Senior AI-Powered Software Development Engineer** in Rajkot, India. 4+ years building software.
+**AI-Powered Software Development Engineer 2** in Rajkot, India. 4+ years building software.
 
 I build AI products people can trust, from the agents and the services behind them to the web and mobile apps people use.
 
@@ -24,7 +24,7 @@ I build AI products people can trust, from the agents and the services behind th
 **Software Development Engineer**, Zignuts Technolab (July 2024 – June 2025)
 - Worked directly with 2 clients to gather requirements and plan releases
 - Built 70+ reusable components for a work order platform with 15+ modules, and connected 9 API services
-- Improved application performance by 30% on a team operations platform
+- Made a team operations platform faster with TanStack Query and Redux Toolkit
 - Skills: React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Firebase, Storybook, Cypress
 
 **Junior Web Developer**, Zignuts Technolab (July 2023 – June 2024)
@@ -58,6 +58,6 @@ Most of my work is private client work, so it is described here without names.
 
 ## Work with me
 
-I'm happy to hear from clients with a product to build and from companies hiring a senior engineer.
+I'm happy to hear from clients with a product to build and from companies hiring an engineer.
 
 [Email](mailto:sarju.dharsandiya13@gmail.com) · [LinkedIn](https://linkedin.com/in/sarju-dharsandiya) · [WhatsApp](https://wa.me/919016161800)
