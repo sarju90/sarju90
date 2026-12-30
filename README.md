@@ -4,7 +4,7 @@
 
 I build AI products people can trust, from the agents and the services behind them to the web and mobile apps people use.
 
-**[See my portfolio](https://sarju-portfolio.vercel.app)**
+**[See my portfolio](https://sarju-portfolio.vercel.app)** · **[Read my CV](https://sarju-portfolio.vercel.app/Sarju_Dharsandiya_CV.pdf)**
 
 ## What I do
 
@@ -17,7 +17,7 @@ I build AI products people can trust, from the agents and the services behind th
 
 | Area | Tools and practices |
 |---|---|
-| **AI engineering** | Multi-agent systems, LangGraph, RAG, vector search, tool calling, context engineering, LLM evaluation, guardrails, human-in-the-loop, voice and multimodal AI |
+| **AI engineering** | Multi-agent systems, LangGraph, MCP, RAG, vector search, tool calling, context engineering, LLM evaluation, guardrails, human-in-the-loop, voice and multimodal AI |
 | **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query |
 | **Mobile** | React Native, iOS, Android |
 | **Backend** | Python, Django, FastAPI, Node.js, Express, WebSockets |
@@ -28,8 +28,8 @@ I build AI products people can trust, from the agents and the services behind th
 
 Most of my work is private client work, so it is described here without names.
 
-- **Multi-agent AI platform for the music industry:** one assistant, nine specialist agents and 2,000+ actions they can take, on web, desktop, iOS and Android
-- **AI farming assistant:** plans a farmer's season and answers by voice in English, Hindi and Gujarati (team hackathon project)
+- **Multi-agent AI platform for the music industry:** one assistant, nine specialist agents and 2,000+ actions they can take, on web, desktop, iOS and Android, with MCP connections to Claude and GPT
+- **AI farming assistant:** plans a farmer's season and answers by voice in English, Hindi and Gujarati, built with a team
 - **AI resume analyzer and builder:** scores a resume the way hiring software reads it, then explains what to improve
 
 [Details and more projects](https://sarju-portfolio.vercel.app/#projects)
