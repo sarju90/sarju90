@@ -15,12 +15,25 @@ I build AI products people can trust, from the agents and the services behind th
 
 ## Experience
 
-| Role at Zignuts Technolab | Dates | Main skills |
-|---|---|---|
-| **Software Development Engineer 2** | July 2025 – Present | Multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js, team leadership |
-| **Software Development Engineer** | July 2024 – June 2025 | React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Node.js, Cypress |
-| **Junior Web Developer** | July 2023 – June 2024 | React, Next.js, JavaScript, Tailwind CSS, Material UI, Node.js, MongoDB |
-| **Web Developer Intern** | Jan 2023 – June 2023 | React, JavaScript, HTML5, CSS3, REST APIs, Git |
+**Software Development Engineer 2**, Zignuts Technolab (July 2025 – Present)
+- Lead a team of 4 to 5 engineers and work directly with clients
+- Build across 13 codebases of an AI platform with 9 agents and 2,000+ actions
+- Secured the AI assistant with 3 levels of access checks, tested for every role
+- Skills: multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js
+
+**Software Development Engineer**, Zignuts Technolab (July 2024 – June 2025)
+- Worked directly with 2 clients to gather requirements and plan releases
+- Built 70+ reusable components for a work order platform with 15+ modules, and connected 9 API services
+- Improved application performance by 30% on a team operations platform
+- Skills: React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Firebase, Storybook, Cypress
+
+**Junior Web Developer**, Zignuts Technolab (July 2023 – June 2024)
+- Built one online store for 2 customer types, trade and retail, with third-party API connections and Excel reports
+- Skills: React, Next.js, JavaScript, Tailwind CSS, Material UI, Node.js, MongoDB
+
+**Web Developer Intern**, Zignuts Technolab (Jan 2023 – June 2023)
+- Built responsive React screens for live client projects and earned a full-time role after 6 months
+- Skills: React, JavaScript, HTML5, CSS3, REST APIs, Git
 
 ## Skills
 
