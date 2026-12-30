@@ -13,12 +13,21 @@ I build AI products people can trust, from the agents and the services behind th
 - Ship web apps with React and Next.js, and iOS and Android apps with React Native
 - Work on the Python services behind AI agents
 
+## Experience
+
+| Role at Zignuts Technolab | Dates | Main skills |
+|---|---|---|
+| **Software Development Engineer 2** | July 2025 – Present | Multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js, team leadership |
+| **Software Development Engineer** | July 2024 – June 2025 | React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Node.js, Cypress |
+| **Junior Web Developer** | July 2023 – June 2024 | React, Next.js, JavaScript, Tailwind CSS, Material UI, Node.js, MongoDB |
+| **Web Developer Intern** | Jan 2023 – June 2023 | React, JavaScript, HTML5, CSS3, REST APIs, Git |
+
 ## Skills
 
 | Area | Tools and practices |
 |---|---|
 | **AI engineering** | Multi-agent systems, LangGraph, MCP, RAG, vector search, tool calling, context engineering, LLM evaluation, guardrails, human-in-the-loop, voice and multimodal AI |
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query |
+| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI, Redux Toolkit, TanStack Query |
 | **Mobile** | React Native, iOS, Android |
 | **Backend** | Python, Django, FastAPI, Node.js, Express, WebSockets |
 | **Data** | PostgreSQL, MongoDB, MySQL, Redis |
