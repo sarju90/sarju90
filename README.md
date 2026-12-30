@@ -22,8 +22,9 @@ I build AI products people can trust, from the agents and the services behind th
 - Skills: multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js
 
 **Software Development Engineer**, Zignuts Technolab (July 2024 – June 2025)
-- Worked directly with 2 clients to gather requirements and plan releases
-- Created 70+ reusable components in Storybook, used across 15+ modules of a work order platform, and connected 9 API services
+- Worked directly with 2 clients, turning their requirements into agreed scope and release plans
+- Built 70+ reusable components in Storybook, used across 15+ modules of a work order platform, and integrated 9 API services
+- Delivered full English and Arabic (right-to-left) support and role-based permissions
 - Built role-based dashboards and Cypress end-to-end tests for a resource planning platform
 - Skills: React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Firebase, Storybook, Cypress
 
