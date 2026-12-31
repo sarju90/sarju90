@@ -6,6 +6,8 @@ I build AI products people can trust, from the agents and the services behind th
 
 **[See my portfolio](https://sarju-portfolio.vercel.app)** · **[Read my CV](https://sarju-portfolio.vercel.app/Sarju_Dharsandiya_CV.pdf)**
 
+Open to React Native, Full Stack, Frontend and Backend roles. CV for each: [React Native](https://sarju-portfolio.vercel.app/cv/Sarju_Dharsandiya_React_Native_Developer_CV.pdf) · [Full Stack](https://sarju-portfolio.vercel.app/cv/Sarju_Dharsandiya_Full_Stack_Developer_CV.pdf) · [Frontend](https://sarju-portfolio.vercel.app/cv/Sarju_Dharsandiya_Frontend_Developer_CV.pdf) · [Backend](https://sarju-portfolio.vercel.app/cv/Sarju_Dharsandiya_Backend_Developer_CV.pdf)
+
 ## What I do
 
 - Lead a team of 4 to 5 engineers at Zignuts Technolab and work directly with clients
