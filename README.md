@@ -27,18 +27,20 @@ Open to React Native, Full Stack, Frontend and Backend roles. CV for each: [Reac
 - Skills: multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js, payload encryption, OAuth and PKCE
 
 **Software Development Engineer**, Zignuts Technolab (July 2024 – June 2025)
-- Owned the frontend of 2 client products end to end, working directly with each client on scope, estimates and releases
-- Architected the frontend of a 15+ module work order platform: shared design system, right-to-left layouts and role-based access
-- Integrated the 9 API services behind its forms, drag-and-drop board and real-time notifications
-- Introduced Cypress end-to-end testing and built role-based dashboards for a resource planning platform
+- Owned the frontend of 2 client products end to end: architecture, estimates and releases with each client
+- Architected the frontend of a 15+ module multi-site work order platform: shared design system and role-based access
+- Integrated 9 API services into work order flows, a drag-and-drop planning board and real-time alerts
+- Introduced Cypress end-to-end testing and built live, role-based budget and time dashboards for a resource planning platform
 - Skills: React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Firebase, Storybook, Cypress
 
 **Junior Web Developer**, Zignuts Technolab (July 2023 – June 2024)
-- Built one online store for 2 customer types, trade and retail, with third-party API connections and Excel reports
+- Built a B2B and B2C storefront with role-based pricing, serving trade and retail customers from one codebase
+- Built scheduled sync jobs with third-party APIs, so stock and prices stay current without manual work
+- Automated Excel reports and order summaries for the business team
 - Skills: React, Next.js, JavaScript, Tailwind CSS, Material UI, Node.js, MongoDB
 
 **Web Developer Intern**, Zignuts Technolab (Jan 2023 – June 2023)
-- Built responsive React screens for live client projects and earned a full-time role after 6 months
+- Shipped responsive React screens and REST API integrations for live client projects; hired full-time after 6 months
 - Skills: React, JavaScript, HTML5, CSS3, REST APIs, Git
 
 ## Skills
