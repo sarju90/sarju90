@@ -18,16 +18,19 @@ Open to React Native, Full Stack, Frontend and Backend roles. CV for each: [Reac
 ## Experience
 
 **Software Development Engineer 2**, Zignuts Technolab (July 2025 – Present)
-- Lead a team of 4 to 5 engineers and work directly with clients
-- Build across 13 codebases of an AI platform with 9 agents and 2,000+ actions
-- Secured the AI assistant with 3 levels of access checks, tested for every role
-- Skills: multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js
+- Lead a team of 4 to 5 engineers, work directly with clients, and shipped 340+ merged pull requests across 12 repositories
+- Built the AI safety layer: 3 levels of access checks over 9 agents and 2,000+ actions, plus human approval
+- Designed end-to-end payload encryption across 7 backend services, their WebSockets and every app
+- Led the OWASP mobile security audit fixes: server-side OAuth with PKCE and no shared keys in the browser
+- Moved the mobile app from a WebView shell to fully native React Native, with offline-first chat
+- Built a Slack workspace migration pipeline: resumable upload, people matching and live progress
+- Skills: multi-agent systems, LangGraph, MCP, RAG, Python, Django, React Native, Next.js, payload encryption, OAuth and PKCE
 
 **Software Development Engineer**, Zignuts Technolab (July 2024 – June 2025)
-- Worked directly with 2 clients, turning their requirements into agreed scope and release plans
-- Built 70+ reusable components in Storybook, used across 15+ modules of a work order platform, and integrated 9 API services
-- Delivered full English and Arabic (right-to-left) support and role-based permissions
-- Built role-based dashboards and Cypress end-to-end tests for a resource planning platform
+- Owned the frontend of 2 client products end to end, working directly with each client on scope, estimates and releases
+- Architected the frontend of a 15+ module work order platform: shared design system, right-to-left layouts and role-based access
+- Integrated the 9 API services behind its forms, drag-and-drop board and real-time notifications
+- Introduced Cypress end-to-end testing and built role-based dashboards for a resource planning platform
 - Skills: React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Firebase, Storybook, Cypress
 
 **Junior Web Developer**, Zignuts Technolab (July 2023 – June 2024)
@@ -44,10 +47,10 @@ Open to React Native, Full Stack, Frontend and Backend roles. CV for each: [Reac
 |---|---|
 | **AI engineering** | Multi-agent systems, LangGraph, MCP, RAG, vector search, tool calling, context engineering, LLM evaluation, guardrails, human-in-the-loop, voice and multimodal AI |
 | **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI, Redux Toolkit, TanStack Query |
-| **Mobile** | React Native, iOS, Android |
+| **Mobile** | React Native, iOS, Android, offline-first apps |
 | **Backend** | Python, Django, FastAPI, Node.js, Express, WebSockets |
 | **Data** | PostgreSQL, MongoDB, MySQL, Redis |
-| **Quality and delivery** | Cypress, Jest, Docker, CI/CD, AI monitoring |
+| **Security and delivery** | Payload encryption, OAuth and PKCE, security audits, Cypress, Jest, Docker, CI/CD, AI monitoring |
 
 ## Selected work
 
